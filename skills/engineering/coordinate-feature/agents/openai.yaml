@@ -1,0 +1,5 @@
+interface:
+  display_name: "Coordinate Feature"
+  short_description: "Build a parent issue as a reviewed PR stack"
+policy:
+  allow_implicit_invocation: false

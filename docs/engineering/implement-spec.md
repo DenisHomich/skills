@@ -11,6 +11,7 @@ You invoke this by typing `/implement-spec`, and the agent won't reach for it on
 | Your situation | Reach for |
 | --- | --- |
 | A spec, split into tickets with blocking edges, that you want landed in one run | `/implement-spec` |
+| A GitHub parent issue whose children should become separate reviewed PRs in a stack | [coordinate-feature](https://aihero.dev/skills-coordinate-feature) |
 | One ticket at a time, in your own [context window](https://www.aihero.dev/ai-coding-dictionary/context-window), [clearing](https://www.aihero.dev/ai-coding-dictionary/clearing) between tickets | [implement](https://aihero.dev/skills-implement) |
 | A spec that isn't split into tickets yet | [to-tickets](https://aihero.dev/skills-to-tickets) first |
 | A small piece of work with no real graph to it | [implement](https://aihero.dev/skills-implement) directly |
